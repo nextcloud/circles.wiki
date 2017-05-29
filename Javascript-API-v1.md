@@ -31,11 +31,11 @@ This function will make the current user joining a circle identified by its Id. 
 This function will make the current user leaving the circle identified by its Id. Will fail if user is the owner of the circle.
 
 
-### `api.searchCircles(type, name, level, callback);`
+### `api.listCircles(type, name, level, callback);`
 
 This function list all circles fitting a search regarding its _name_ and the _level_ and the rights from the current user. In case of Hidden circle, _name_ needs to be complete so the circle is included in the list (or if the current user is the owner)
 
-example: `api.searchCircles('all', '', 8, callback);` will returns all circles when the current user is at least an Admin.
+example: `api.listCircles('all', '', 8, callback);` will returns all circles when the current user is at least an Admin.
 
 
 ### `api.destroyCircle(circleId, callback);`
@@ -72,6 +72,7 @@ _Source_ is the app that is sharing the _item_ and _type_ can be used by the app
 
 ### `api.linkCircle(circleId, remote, callback);`
 
-Initiate a link procedure. _circleId_ is the local circle and _remote_ is the target for the link.  
+Initiate a link procedure.  Current user must be at least Admin of the circle.  
+_circleId_ is the local circle and _remote_ is the target for the link.  
 _Remote_ format is: <circle_name>@<remote_host> when remote_host must be a valid HTTPS address.
 
