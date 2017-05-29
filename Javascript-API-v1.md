@@ -1,4 +1,16 @@
-### `createCircle(type, name, callback);`
+### Calling the API:
+
+in the PHP of your app, you will need to load the Circles.js:
+`<?php script('circles', 'circles'); ?>`
+
+Then from your Javascript:
+`var api = OCA.Circles.api;`
+
+
+***
+### Using the API:
+
+### `api.createCircle(type, name, callback);`
 
 Create a new circle. You must specify _type_ and _name_. _type_ is one of this value: 
 >     CIRCLES_PERSONAL is 1 or 'personal';
@@ -7,33 +19,33 @@ Create a new circle. You must specify _type_ and _name_. _type_ is one of this v
 >     CIRCLES_PUBLIC is 8 or 'public'; 
 
 
-### `joinCircle(circleId, callback);`
+### `api.joinCircle(circleId, callback);`
 
 This function will make the current user to join a circle identified by its Id.
 
 
-### `leaveCircle(circleId, callback);`
+### `api.leaveCircle(circleId, callback);`
 
 
-### `searchCircles(type, name, level, callback);`
+### `api.searchCircles(type, name, level, callback);`
 
 
-### `destroyCircle(circleId, callback);`
+### `api.destroyCircle(circleId, callback);`
 
 
-### `detailsCircle(circleId, callback);`
+### `api.detailsCircle(circleId, callback);`
 
 
-### `addMember(circleId, userId, callback);`
+### `api.addMember(circleId, userId, callback);`
 
 
-### `removeMember(circleId, userId, callback);`
+### `api.removeMember(circleId, userId, callback);`
 
 
-### `levelMember(circleId, userId, level, callback);`
+### `api.levelMember(circleId, userId, level, callback);`
 
 
-### `shareToCircle(circleId, source, type, item, callback);`
+### `api.shareToCircle(circleId, source, type, item, callback);`
 
 
-### `linkCircle(circleId, remote, callback);`
+### `api.linkCircle(circleId, remote, callback);`
