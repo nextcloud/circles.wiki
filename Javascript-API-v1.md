@@ -1,4 +1,4 @@
-### Calling the API:
+## Calling the API
 
 in the PHP of your app, you will need to load the Circles.js:
 `<?php script('circles', 'circles'); ?>`
@@ -8,7 +8,7 @@ Then from your Javascript:
 
 
 ***
-### Using the API:
+## Using the API to manage Circles
 
 ### `api.createCircle(type, name, callback);`
 
@@ -38,14 +38,18 @@ This function list all circles fitting a search regarding its _name_ and the _le
 example: `api.listCircles('all', '', 8, callback);` will returns all circles when the current user is at least an Admin.
 
 
+### `api.detailsCircle(circleId, callback);`
+
+Returns details on the circle. If the current user is a member, the members list will be return as well.
+
+
 ### `api.destroyCircle(circleId, callback);`
 
 This function will destroy the circle if the current user is the Owner.
 
 
-### `api.detailsCircle(circleId, callback);`
-
-Returns details on the circle. If the current user is a member, the members list will be return as well.
+***
+## Using the API to manage Members
 
 
 ### `api.addMember(circleId, userId, callback);`
@@ -64,10 +68,20 @@ Edit the level of a member of the circle. The current level of the target needs 
 the user that initiate the process (ie. the current user).
 
 
+
+***
+## Using the API to manage Shares
+
+
 ### `api.shareToCircle(circleId, source, type, item, callback);`
 
 This function will share an item (array) to the circle identified by its Id.  
 _Source_ is the app that is sharing the _item_ and _type_ can be used by the app to identified the payload.  
+
+
+
+***
+## Using the API to manage Links
 
 
 ### `api.linkCircle(circleId, remote, callback);`
