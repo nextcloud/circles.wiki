@@ -22,11 +22,15 @@ returns `\OCA\Circles\Model\Circle`
 
 This function will make the current user joining a circle identified by its Id.
 
+returns `\OCA\Circles\Model\Member`
+
+
 
 ### `Circles::leaveCircle($circleId);`
 
 This function will make the current user leaving the circle identified by its Id. Will fail if user is the owner of the circle.
 
+returns `\OCA\Circles\Model\Member`
 
 ### `Circles::listCircles($type, $name = '', $level = 0);`
 
@@ -34,19 +38,19 @@ This function list all circles fitting a search regarding its _name_ and the _le
 
 example: `Circles::listCircles(Circle::CIRCLES_ALL, '', 8, callback);` will returns all circles when the current user is at least an Admin.
 
-
+returns `\OCA\Circles\Model\Circle[]`
 
 ### `Circles::detailsCircle($circleId);`
 
 Returns details on the circle. If the current user is a member, the members list will be return as well.
 
-
+returns `\OCA\Circles\Model\Circle`
 
 ### `Circles::destroyCircle($circleId);`
 
 This function will destroy the circle if the current user is the Owner.
 
-
+returns nothing
 
 ***
 ## Using the API to manage Members:
@@ -56,17 +60,26 @@ This function will destroy the circle if the current user is the Owner.
 
 This function will add a user as member of the circle. Current user need at least to be Moderator.
 
+returns `\OCA\Circles\Model\Member[]`
 
 >>> `Circles::removeMember($circleId, $userId);`
 
 This function will remove a member from the circle. Current user needs to be at least Moderator and have a higher level that the targeted member.
 
+returns `\OCA\Circles\Model\Member[]`
 
 >>> `Circles::levelMember($circleId, $userId, $level);`
 
 Edit the level of a member of the circle. The current level of the target needs to be lower than the user that initiate the process (ie. the current user). The new level of the target cannot be the same than the current level of 
 the user that initiate the process (ie. the current user).
 
+returns `\OCA\Circles\Model\Member[]`
+
+
+
+
+***
+## Using the API to manage Shares:
 
 ### `Circles::shareToCircle($circleId, $source, $type, array $payload, $broadcaster);`
 
