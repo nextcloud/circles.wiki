@@ -86,6 +86,7 @@ returns `\OCA\Circles\Model\Member[]`
 This function will share an item (array) to the circle identified by its Id.  
 _Source_ is the app that is sharing the _item_ and _type_ can be used by the app to identified the payload.  
 
+return nothing
 
 ### `Circles::linkCircle($circleId, $remote);`
 
@@ -93,4 +94,4 @@ Initiate a link procedure. Current user must be at least Admin of the circle.
 _circleId_ is the local circle and _remote_ is the target for the link.  
 _Remote_ format is: <circle_name>@<remote_host> when remote_host must be a valid HTTPS address.
 
-
+returns `\OCA\Circles\Model\FederatedLink`
