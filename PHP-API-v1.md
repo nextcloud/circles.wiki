@@ -56,19 +56,19 @@ returns nothing
 ## Using the API to manage Members:
 
 
->>> `Circles::addMember($circleId, $userId);`
+### `Circles::addMember($circleId, $userId);`
 
 This function will add a user as member of the circle. Current user need at least to be Moderator.
 
 returns `\OCA\Circles\Model\Member[]`
 
->>> `Circles::removeMember($circleId, $userId);`
+### `Circles::removeMember($circleId, $userId);`
 
 This function will remove a member from the circle. Current user needs to be at least Moderator and have a higher level that the targeted member.
 
 returns `\OCA\Circles\Model\Member[]`
 
->>> `Circles::levelMember($circleId, $userId, $level);`
+### `Circles::levelMember($circleId, $userId, $level);`
 
 Edit the level of a member of the circle. The current level of the target needs to be lower than the user that initiate the process (ie. the current user). The new level of the target cannot be the same than the current level of 
 the user that initiate the process (ie. the current user).
