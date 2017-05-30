@@ -87,7 +87,7 @@ This function will share an item (array) to the circle identified by its Id.
 _Source_ is the app that is sharing the _item_ and _type_ can be used by the app to identified the payload.  
 
 
->>> `Circles::linkCircle($circleId, $remote);`
+### `Circles::linkCircle($circleId, $remote);`
 
 Initiate a link procedure. Current user must be at least Admin of the circle.  
 _circleId_ is the local circle and _remote_ is the target for the link.  
