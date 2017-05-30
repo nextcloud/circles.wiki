@@ -1,6 +1,6 @@
 ## Calling the API
 
-in the PHP of your app, you will need to load the Circles.js:
+in the PHP of your app, you will need to load the Circles.js:  
 `<?php script('circles', 'circles.v1'); ?>`
 
 Then from your Javascript:
