@@ -1,6 +1,6 @@
 ## Calling the API
 
-`use OCA\Circles\Api\Circles;`
+`use OCA\Circles\Api\v1\Circles;`
 
 
 ***
