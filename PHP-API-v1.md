@@ -1,10 +1,10 @@
-### Calling the API:
+## Calling the API:
 
 `use OCA\Circles\Api\Circles;`
 
 
 ***
-### Using the API:
+## Using the API to manage Circles:
 
 ### `Circles::createCircle($type, $name);`
 
@@ -15,6 +15,8 @@ You must specify _type_ and _name_. _type_ is one of this value:
 >     CIRCLES_HIDDEN is 2 or 'hidden';
 >     CIRCLES_PRIVATE is 4 or 'private';
 >     CIRCLES_PUBLIC is 8 or 'public'; 
+
+returns `\OCA\Circles\Model\Circle`
 
 ### `Circles::joinCircle($circleId);`
 
@@ -33,14 +35,21 @@ This function list all circles fitting a search regarding its _name_ and the _le
 example: `Circles::listCircles(Circle::CIRCLES_ALL, '', 8, callback);` will returns all circles when the current user is at least an Admin.
 
 
+
+### `Circles::detailsCircle($circleId);`
+
+Returns details on the circle. If the current user is a member, the members list will be return as well.
+
+
+
 ### `Circles::destroyCircle($circleId);`
 
 This function will destroy the circle if the current user is the Owner.
 
 
-### `Circles::detailsCircle($circleId);`
 
-Returns details on the circle. If the current user is a member, the members list will be return as well.
+***
+## Using the API to manage Members:
 
 
 >>> `Circles::addMember($circleId, $userId);`
