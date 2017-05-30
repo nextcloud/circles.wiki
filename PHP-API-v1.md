@@ -1,10 +1,10 @@
-## Calling the API:
+## Calling the API
 
 `use OCA\Circles\Api\Circles;`
 
 
 ***
-## Using the API to manage Circles:
+## Using the API to manage Circles
 
 ### `Circles::createCircle($type, $name);`
 
@@ -53,7 +53,7 @@ This function will destroy the circle if the current user is the Owner.
 returns nothing
 
 ***
-## Using the API to manage Members:
+## Using the API to manage Members
 
 
 ### `Circles::addMember($circleId, $userId);`
@@ -79,7 +79,7 @@ returns `\OCA\Circles\Model\Member[]`
 
 
 ***
-## Using the API to manage Shares:
+## Using the API to manage Shares
 
 ### `Circles::shareToCircle($circleId, $source, $type, array $payload, $broadcaster);`
 
@@ -88,6 +88,12 @@ _Source_ is the app that is sharing the _item_ and _type_ can be used by the app
 
 return nothing
 
+
+
+***
+## Using the API to manage Links
+
+
 ### `Circles::linkCircle($circleId, $remote);`
 
 Initiate a link procedure. Current user must be at least Admin of the circle.  
@@ -95,3 +101,4 @@ _circleId_ is the local circle and _remote_ is the target for the link.
 _Remote_ format is: <circle_name>@<remote_host> when remote_host must be a valid HTTPS address.
 
 returns `\OCA\Circles\Model\FederatedLink`
+
