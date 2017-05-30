@@ -16,12 +16,12 @@ You must specify _type_ and _name_. _type_ is one of this value:
 >     CIRCLES_PRIVATE is 4 or 'private';
 >     CIRCLES_PUBLIC is 8 or 'public'; 
 
->>> `Circles::joinCircle($circleId);`
+### `Circles::joinCircle($circleId);`
 
-This function will make the current user joining a circle identified by its Id. If the type
+This function will make the current user joining a circle identified by its Id.
 
 
->>> `Circles::leaveCircle($circleId);`
+### `Circles::leaveCircle($circleId);`
 
 This function will make the current user leaving the circle identified by its Id. Will fail if user is the owner of the circle.
 
