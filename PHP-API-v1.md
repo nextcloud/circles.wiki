@@ -36,7 +36,7 @@ returns `\OCA\Circles\Model\Member`
 
 This function list all circles fitting a search regarding its _name_ and the _level_ and the rights from the current user. In case of Hidden circle, _name_ needs to be complete so the circle is included in the list (or if the current user is the owner)
 
-example: `Circles::listCircles(Circle::CIRCLES_ALL, '', 8, callback);` will returns all circles when the current user is at least an Admin.
+example: `Circles::listCircles(Circle::CIRCLES_ALL, '', 8);` will returns all circles when the current user is at least an Admin.
 
 returns `\OCA\Circles\Model\Circle[]`
 
