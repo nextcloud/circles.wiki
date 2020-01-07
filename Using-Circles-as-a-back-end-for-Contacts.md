@@ -1,0 +1,33 @@
+Since 0.18.0, it is possible to manage your Contacts and Circles' members from a single UI. 
+
+### Groups, Local users & external members
+
+
+
+### Existing shares
+
+
+
+
+### Setup
+
+To enable this feature, you need to run this `occ` command from the command line: 
+
+`./occ config:app:set --value '1' circles contact_backend`
+
+This will remove the Circles icon from the top-app-bar, disable the Circles UI and lock the API.
+
+While this is not adviced, you can re-enable the access to the normal interface of the `Circles` app and let your users manage more circles using this command:
+
+`./occ config:app:set --value '1' circles still_frontend`
+
+This will makes the icons of the Circles app available in the top-app-bar and unlock the API.
+
+As an admin, you can synchronize your users' Contacts using this `occ` command:
+
+`./occ circles:sync`
+
+By running this command, the groups previously created in the Contacts app will generate new Circles, and Contacts belonging to this groups will become members of those Circles.
+
+
+
