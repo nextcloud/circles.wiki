@@ -1,5 +1,15 @@
 Since 0.18.0, it is possible to manage your Contacts and Circles' members from a single UI. 
 
+
+### Limitations
+
+**- Password are not enforced anymore.**  
+Because a Contact can have a mail address and a Federated CloudId, and a single share entry is generated per member, it is not possible to enforce the generation of a password. Even if the _enforce password_ option is enabled, the link sent to the mail address of the contact will not be password protected.
+
+**- Delayed mail for existing shares.**
+
+
+
 ### Groups, Local users & external members
 
 
