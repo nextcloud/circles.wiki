@@ -7,7 +7,7 @@ Since 0.18.0, it is possible to manage your Contacts and Circles' members from a
 Because a Contact can have a mail address and a Federated CloudId, and a single share entry is generated per member, it is not possible to enforce the generation of a password. Even if the _enforce password_ option is enabled, the link sent to the mail address of the contact will not be password protected.
 
 **- Delayed mail for existing shares.**
-
+Some Dav Client upgrades the vCards while typing, meaning that when adding a mail address or a CloudId to a Contact, the vCard can contains incomplete information. The shares are generated from a background job and on vCard not fleshly edited (less than 5 minutes).
 
 
 ### Groups, Local users & external members
