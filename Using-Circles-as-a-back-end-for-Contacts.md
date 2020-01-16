@@ -17,7 +17,8 @@ Some Dav Client upgrades the vCards while typing, meaning that when adding a mai
 In the Contacts app, you can set _Mail addresses_ and _Cloud Ids_.  
 
 When adding a Cloud Id, files are shared using federated sharing protocol, so the recipient will see the shared files on his own Nextcloud.
-The mail addresses are used to identify _local_ and _remote_ users: a user is considered _local_ if one of the mail addresses have the format _username_@_local-instance-of-nextcloud_. A user is considered _remote_ if none of the mail address can confirm that the user is local.  
+The mail addresses are used to identify _local_ and _remote_ users: a user is considered _local_ if one of the mail addresses or Cloud Ids have the format _username_@_local-instance-of-nextcloud_, or if the entry is just the _username_ of an existing local account.   
+A user is considered _remote_ if none of the mail address can confirm that the user is local.  
 If a user is considered remote, a mail will be generated when sharing a file.  
 
 In the current example. The local instance of Nextcloud is _nc18.artificial-owl.com_ while the login of the recipient is _test1_; meaning that any share to this member will be done locally.  
