@@ -36,7 +36,8 @@ The value (_'8'_) represents the type of the Circle to be generated when contact
 
 - '8' is for _public_ Circles,
 - '4' is for _closed_ Circles,
-- '2' is for _secret_ Circles.
+- '2' is for _secret_ Circles,
+- '1' is for _personal_ Circles.
 
 While this is not adviced, you can re-enable the access to the normal interface of the `Circles` app and let your users manage more circles using this command:
 
