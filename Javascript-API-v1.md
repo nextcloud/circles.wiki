@@ -1,10 +1,20 @@
 ## Calling the API
 
 in the PHP of your app, you will need to load the Circles.js:  
-`<?php script('circles', 'circles.v1'); ?>`
+```php
+<?php
+script('circles', 'circles.v1.circles');
+script('circles', 'circles.v1.members');
+script('circles', 'circles.v1.links');
+script('circles', 'circles.v1');
+?>
+```
+
 
 Then from your Javascript:
-`var api = OCA.Circles.api;`
+```js
+var api = OCA.Circles.api;
+```
 
 
 ***
